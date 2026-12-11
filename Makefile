@@ -1,4 +1,6 @@
-MODULES := sdk portscan subfinder httpprobe nuclei katana cloudlist
+# noop is an example-only module: it is tested here but must never be added to
+# the build target or the publish matrix.
+MODULES := sdk portscan subfinder httpprobe nuclei katana cloudlist noop
 
 .PHONY: test build generate
 
