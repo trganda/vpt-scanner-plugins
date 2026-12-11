@@ -11,6 +11,7 @@ Public runtime scanner plugins and the shared go-plugin gRPC SDK for VPT.
 - `nuclei`: nuclei-backed vulnerability scanning (`vuln`).
 - `katana`: Katana-backed in-scope web crawling (`katana`).
 - `cloudlist`: Cloudlist-backed, domain-scoped cloud asset discovery (`cloudlist`).
+- `noop`: example-only manifest-free plugin that always reports zero findings. It is tested but never built for release and must not be deployed to a VPT node.
 
 ## Protocol
 
